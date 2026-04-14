@@ -178,8 +178,13 @@
   },
   "active": "2490672c24b9d0b8",
   "lastOpenFiles": [
-    "analyses",
+    "concepts/learning-machines.md",
+    "concepts/machine-intelligence.md",
+    "concepts/turing-test.md",
+    "entities/alan-turing.md",
+    "sources/computing-machinery-and-intelligence.md",
+    "index.md",
     "log.md",
-    "index.md"
+    "analyses"
   ]
 }
